@@ -1,0 +1,6 @@
+{
+  "name": "Cadence AI Chat",
+  "description": "Interactive Gemini AI chat workspace with custom system instructions, reusable prompt presets, and persistent conversation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
